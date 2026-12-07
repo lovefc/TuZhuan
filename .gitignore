@@ -1,0 +1,16 @@
+# ---- 构建产物 ----
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+
+# ---- 运行期产生的文件（每个用户的本地状态与日志）----
+logs/
+config.json
+*.log
+
+# ---- 内部记录，不随仓库发布 ----
+优化清单.md
+.workbuddy/
