@@ -26,7 +26,7 @@
 2. 双击 `TuZhuan.exe`。
 3. 把图片或整个文件夹拖进窗口，选输出格式，点「开始转换」。
 
-输出默认落在**原图所在目录的 `Converted` 子文件夹**，原图永不修改。
+输出默认落在**原图所在目录的 `Converted` 子文件夹**，原图不会修改。
 
 ```text
 publish\
@@ -47,10 +47,6 @@ publish\
 | **输入** | `jpg jpeg jpe jfif png bmp gif tif tiff ico tga pcx ppm pgm pbm pnm xbm xpm wbmp webp` `pdf ps eps svg svgz mng` |
 | **输出** | JPG、PNG、BMP、GIF、TIFF、TGA、WebP、PDF、**ICO（多尺寸 16~256）**，以及「其他格式…」里当前引擎可写的全部格式 |
 | **不支持** | HEIC/HEIF、AVIF、JXL、JXR、EXR、QOI、PSD、DPX、HDR、相机 RAW（Windows 版引擎未编入这些依赖） |
-
-清单之外的扩展名**直接跳过，不弹窗**，只在状态栏汇总一句、明细写日志 —— 拖一个混杂的文件夹不会被几十个提示框淹没。
-
-SVG 只读不写；PDF/EPS/PS 写入需要额外的 PDF 渲染组件（不随包）。
 
 ## 压缩
 
@@ -110,8 +106,7 @@ TuZhuan\
 ├─ runtime\gm\         # 图片处理引擎运行时（构建时复制到 publish\gm）
 ├─ docs\screenshot.png # 主界面截图
 ├─ publish.ps1         # 构建脚本（自动补环境）
-├─ publish.bat         # 双击入口，转发给 publish.ps1
-└─ 测试清单.md          # 手工验收与回归用例
+└─ publish.bat         # 双击入口，转发给 publish.ps1
 ```
 
 ## 已知限制
@@ -123,6 +118,4 @@ TuZhuan\
 
 ## 致谢与许可
 
-图片处理引擎基于 [GraphicsMagick](https://www.graphicsmagick.org/)（MIT 风格许可），随包运行时的许可证文本见 `publish\gm\licenses\`。
-
-本项目由 **lovefc** 开发维护 · <https://github.com/lovefc/TuZhuan>
+图片处理引擎基于 [GraphicsMagick](https://www.graphicsmagick.org/)(MIT 风格许可)。
